@@ -1,5 +1,5 @@
 #Descripción del Proyecto
-Landing Page Habitat Total E.S.P
+Landing Page Habitat Total E.S.P empresa que garantiza la prestación eficiente y el manejo adecuando de los servicios domiciliarios y actividades complementarias
 
 
 #Agents Rules
@@ -20,4 +20,4 @@ Landing Page Habitat Total E.S.P
 ##  Stack Tecnológico
 
 - **Frontend**: HTML5, CSS, Javascript
-- **Estilos**:Bootstrap
+- **Estilos**:Bootstrap 

@@ -1,11 +1,236 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Habitat Total E.S.P</title>
+    <title>Hábitat Total E.S.P. S.A.S.</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
 </head>
 <body>
-    
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="images/habitat-logotipo.png" alt="Logo Hábitat Total" height="50">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#mision">Misión</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#vision">Visión</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#valores">Valores</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Carousel -->
+    <section class="hero-section mt-5">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/slider_banner.jpg" class="d-block w-100" alt="Slider 1">
+                    <div class="carousel-caption">
+                        <h1>Soluciones integrales en gestión ambiental</h1>
+                        <p>Calidad, agilidad y sostenibilidad para el bienestar de nuestros usuarios.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/slider_banner_02.jpg" class="d-block w-100" alt="Slider 2">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+    <!-- Services Section -->
+    <section id="servicios" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Nuestros Servicios</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <i class="bi bi-recycle text-primary fs-1"></i>
+                            <h3 class="card-title h5 mt-3">Gestión de Residuos</h3>
+                            <p class="card-text">Recolección, transporte, tratamiento y disposición final de residuos sólidos ordinarios, especiales y peligrosos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <i class="bi bi-truck text-primary fs-1"></i>
+                            <h3 class="card-title h5 mt-3">Alquiler de Equipos</h3>
+                            <p class="card-text">Alquiler de vehículo compactador de residuos sólidos y equipos especializados.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <i class="bi bi-clipboard-check text-primary fs-1"></i>
+                            <h3 class="card-title h5 mt-3">Planes de Gestión</h3>
+                            <p class="card-text">Elaboración de PGIRS y Planes de Gestión Ambiental para sectores municipal, institucional y comercial.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="mision" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="images/about-us.jpg" alt="Sobre Nosotros" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="mb-4">Nuestra Misión</h2>
+                    <p class="lead">Hábitat Total E.S.P. S.A.S. garantiza la prestación eficiente y el manejo adecuado de los servicios domiciliarios y actividades complementarias, brindando calidad, agilidad, transparencia y continuidad.</p>
+                    <p>Nos respaldan la innovación tecnológica, la ética profesional y la sostenibilidad ambiental, siempre pensando en el bienestar de nuestros usuarios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section id="vision" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2">
+                    <img src="images/mision.jpg" alt="Nuestra Visión" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-6 order-lg-1">
+                    <h2 class="mb-4">Nuestra Visión</h2>
+                    <p class="lead">Para el año 2025, Hábitat Total E.S.P. S.A.S. será reconocida en el departamento de Antioquia por sus principios de eficiencia, eficacia, responsabilidad social y ambiental, en la prestación adecuada de sus servicios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section id="valores" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Valores Corporativos</h2>
+            <div class="row g-4">
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <i class="bi bi-star text-primary fs-1"></i>
+                        <h3 class="h5 mt-3">Efectividad</h3>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <i class="bi bi-award text-primary fs-1"></i>
+                        <h3 class="h5 mt-3">Calidad</h3>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <i class="bi bi-lightning text-primary fs-1"></i>
+                        <h3 class="h5 mt-3">Agilidad</h3>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center">
+                        <i class="bi bi-shield-check text-primary fs-1"></i>
+                        <h3 class="h5 mt-3">Transparencia</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Policy Section -->
+    <section id="politica" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="text-center mb-4">Política de Gestión</h2>
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <p class="card-text">Basados en los principios de <strong>Hábitat Total E.S.P. S.A.S.</strong> como empresa emprendedora en los componentes de los servicios públicos, contamos con un <strong>compromiso gerencial integral</strong> en todos los aspectos de la organización.</p>
+                            <p class="card-text">Esto incluye la participación activa de contratistas, proveedores y nuestro propio talento humano. Además, realizamos gestión y control de riesgos financieros, económicos, sociales, de salud y seguridad laboral, e impactos ambientales.</p>
+                            <p class="card-text">Todo nuestro accionar está <strong>soportado en procesos documentados</strong>, formación constante y cumplimiento de la normatividad que regula nuestra actividad.</p>
+                            <div class="alert alert-primary mt-4">
+                                <strong>Nuestro compromiso será siempre en beneficio de nuestros clientes.</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h2 class="mb-4">Información de Contacto</h2>
+                    <div class="contact-info">
+                        <p><i class="bi bi-geo-alt me-2"></i>Calle 30 No. 38 - 22</p>
+                        <p><i class="bi bi-telephone me-2"></i><a href="tel:3136618628">313 661 8628</a></p>
+                        <p><i class="bi bi-globe me-2"></i><a href="http://www.habitattotal.com" target="_blank">www.habitattotal.com</a></p>
+                        <p><i class="bi bi-envelope me-2"></i><a href="mailto:info@habitattotal.com">info@habitattotal.com</a></p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h3 class="card-title">Envíanos un mensaje</h3>
+                            <form>
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Nombre completo">
+                                </div>
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="Correo electrónico">
+                                </div>
+                                <div class="mb-3">
+                                    <textarea class="form-control" rows="4" placeholder="Mensaje"></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 Hábitat Total E.S.P. S.A.S. | Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                    <a href="#" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
